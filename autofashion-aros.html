@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venta de Aros para Vehículos en RD | Deportivos y de Lujo | Auto Fashion</title>
+<meta name="description" content="⭐ Transforma tu auto con aros nuevos. Venta de aros 17, 18, 20 y más en RD. Diseños deportivos, de lujo y réplicas OEM. ¡Asesoría y envío gratis!">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --accent: #FD9126;
+    --yellow: #F9F436;
+    --dark: #333333;
+    --black: #000;
+    --white: #fff;
+    --gray-light: #F5F5F5;
+    --gray-mid: #EBEBEB;
+    --gray-border: #e0e0e0;
+    --text-dark: #444444;
+    --text-mid: #666666;
+    --text-light: #999999;
+    --link-green: #06a161;
+    --price-color: #333;
+    --font-main: 'Roboto', sans-serif;
+    --font-display: 'Anton', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-main);
+    font-size: 14px;
+    color: var(--text-dark);
+    background: var(--white);
+  }
+
+  a { text-decoration: none; color: inherit; }
+  img { max-width: 100%; display: block; }
+  ul { list-style: none; }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+
+  /* ── TOP BAR ── */
+  #top_bar {
+    background: var(--dark);
+    color: var(--white);
+    font-size: 12px;
+    padding: 6px 0;
+  }
+  #top_bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  #top_bar a { color: var(--white); }
+  #top_bar .nav_right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  #top_bar .nav_right a:hover { color: var(--yellow); }
+  .cart-icon-top { font-size: 18px; }
+
+  /* ── HEADER PRIMARY ── */
+  #header_primary {
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-border);
+    padding: 14px 0;
+  }
+  #header_primary .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .logo img { height: 60px; width: auto; }
+  .logo-text {
+    font-family: var(--font-display);
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: var(--black);
+  }
+  .logo-text span { color: var(--accent); }
+
+  .header-benefits {
+    display: flex;
+    gap: 18px;
+    font-size: 11px;
+    color: var(--text-mid);
+    flex: 1;
+    justify-content: flex-end;
+  }
+  .benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    max-width: 150px;
+    text-align: left;
+  }
+  .benefit-item .icon { font-size: 20px; color: var(--text-mid); }
+  .benefit-item strong { display: block; font-size: 10px; text-transform: uppercase; color: var(--text-dark); font-weight: 700; }
+
+  /* ── NAVIGATION ── */
+  #nav_bar {
+    background: var(--white);
+    border-bottom: 2px solid var(--gray-border);
+  }
+  #nav_bar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mega-menu {
+    display: flex;
+    align-items: stretch;
+  }
+  .mega-menu > li {
+    position: relative;
+  }
+  .mega-menu > li > a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-dark);
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+  }
+  .mega-menu > li > a:hover { background: var(--gray-light); }
+  .mega-menu > li.cat-btn > a {
+    background: var(--accent);
+    color: var(--black);
+    font-family: var(--font-display);
+    letter-spacing: 1px;
+  }
+  .mega-menu > li.cat-btn > a:hover { background: var(--white); }
+
+  .search-form-nav {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--gray-border);
+    border-radius: 20px;
+    overflow: hidden;
+    height: 36px;
+    width: 280px;
+    margin: 8px 0;
+  }
+  .search-form-nav input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0 14px;
+    font-size: 13px;
+    color: var(--text-dark);
+    background: transparent;
+  }
+  .search-form-nav button {
+    background: var(--dark);
+    border: none;
+    color: var(--white);
+    padding: 0 14px;
+    height: 100%;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.2s;
+  }
+  .search-form-nav button:hover { background: var(--accent); }
+
+  /* ── BREADCRUMB ── */
+  #breadcrumb {
+    background: #F9F9F9;
+    border-top: 1px solid #F3F3F3;
+    border-bottom: 1px solid #F3F3F3;
+    padding: 10px 0;
+    margin-top: 5px;
+    font-size: 12px;
+    color: var(--text-light);
+  }
+  #breadcrumb a { color: #bbbbbb; }
+  #breadcrumb a:hover { color: var(--link-green); }
+  #breadcrumb .sep { margin: 0 6px; color: #ccc; }
+
+  /* ── MAIN CONTENT ── */
+  #wrapper { padding: 20px 0 40px; }
+  .page-heading {
+    font-family: var(--font-display);
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+
+  /* Product list toolbar */
+  .products-selection {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-top: 1px solid var(--gray-border);
+    border-bottom: 1px solid var(--gray-border);
+    padding: 8px 0;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .sort-select {
+    position: relative;
+    display: inline-block;
+  }
+  .sort-select select {
+    appearance: none;
+    background: var(--white);
+    border: 1px solid var(--gray-border);
+    border-radius: 4px;
+    padding: 6px 30px 6px 10px;
+    font-size: 13px;
+    color: var(--text-dark);
+    cursor: pointer;
+    outline: none;
+  }
+  .sort-select::after {
+    content: '▾';
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 12px;
+    color: var(--text-mid);
+  }
+  .grid-list-switch { display: flex; gap: 4px; }
+  .grid-list-switch button {
+    background: none;
+    border: 1px solid var(--gray-border);
+    padding: 5px 8px;
+    cursor: pointer;
+    color: var(--text-mid);
+    border-radius: 3px;
+    font-size: 14px;
+    transition: all 0.2s;
+  }
+  .grid-list-switch button.active,
+  .grid-list-switch button:hover { background: var(--dark); color: var(--white); border-color: var(--dark); }
+
+  .pagination-top { margin-left: auto; display: flex; gap: 6px; }
+  .pagination-top a, .pagination-top span {
+    display: flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px;
+    border: 1px solid var(--gray-border);
+    border-radius: 4px;
+    font-size: 12px;
+    color: var(--text-mid);
+    transition: all 0.2s;
+  }
+  .pagination-top a:hover { background: var(--dark); color: var(--white); border-color: var(--dark); }
+  .pagination-top span { background: var(--dark); color: var(--white); border-color: var(--dark); }
+
+  /* Product grid */
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+  }
+
+  @media (max-width: 1100px) { .product-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 768px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .product-grid { grid-template-columns: 1fr; } }
+
+  .product-card {
+    background: var(--white);
+    border: 1px solid transparent;
+    border-radius: 6px;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    overflow: hidden;
+  }
+  .product-card:hover {
+    border-color: var(--gray-border);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+    transform: translateY(-2px);
+  }
+  .product-img-wrap {
+    position: relative;
+    background: var(--gray-light);
+    overflow: hidden;
+    aspect-ratio: 280/320;
+  }
+  .product-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+  .product-card:hover .product-img-wrap img { transform: scale(1.04); }
+
+  .product-info { padding: 12px; }
+  .product-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.4;
+    min-height: 54px;
+  }
+  .product-name a { color: inherit; }
+  .product-name a:hover { color: var(--accent); }
+
+  .product-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--price-color);
+    margin-bottom: 4px;
+  }
+  .tax-label { font-size: 11px; color: var(--text-light); font-weight: 400; }
+
+  .stars { display: flex; align-items: center; gap: 4px; margin-bottom: 6px; }
+  .stars span { color: #ccc; font-size: 12px; }
+  .stars .count { font-size: 11px; color: var(--text-light); }
+
+  .product-desc {
+    font-size: 12px;
+    color: var(--text-mid);
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Pagination bottom */
+  .pagination-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .product-count { font-size: 13px; color: var(--text-mid); }
+  .pagination-list { display: flex; gap: 4px; }
+  .pagination-list a, .pagination-list span {
+    display: flex; align-items: center; justify-content: center;
+    min-width: 36px; height: 36px; padding: 0 8px;
+    border: 1px solid var(--gray-border);
+    border-radius: 4px;
+    font-size: 13px;
+    color: var(--text-dark);
+    transition: all 0.2s;
+  }
+  .pagination-list a:hover { background: var(--dark); color: var(--white); border-color: var(--dark); }
+  .pagination-list span.active { background: var(--dark); color: var(--white); border-color: var(--dark); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--dark); color: #aaa; font-size: 13px; margin-top: 50px; }
+
+  #footer-tertiary { padding: 40px 0 30px; border-bottom: 1px solid #444; }
+  #footer-tertiary .container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+  }
+
+  @media (max-width: 900px) {
+    #footer-tertiary .container { grid-template-columns: repeat(2, 1fr); }
+    .header-benefits { display: none; }
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    #footer-tertiary .container { grid-template-columns: 1fr; }
+    .mega-menu > li > a { padding: 12px 10px; font-size: 11px; }
+  }
+
+  .footer-section .title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    color: var(--white);
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .footer-section ul li { margin-bottom: 8px; }
+  .footer-section ul li a {
+    color: #aaa;
+    font-size: 12px;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .footer-section ul li a::before { content: '›'; font-size: 14px; }
+  .footer-section ul li a:hover { color: var(--yellow); }
+
+  .footer-contact p { margin-bottom: 8px; font-size: 12px; display: flex; align-items: flex-start; gap: 8px; }
+  .footer-contact .icon { font-size: 16px; margin-top: 1px; flex-shrink: 0; color: var(--yellow); }
+
+  .footer-social { display: flex; gap: 10px; margin-top: 10px; }
+  .footer-social a {
+    display: flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    color: var(--yellow);
+    font-size: 16px;
+    transition: all 0.2s;
+    text-decoration: none;
+  }
+  .footer-social a:hover { background: var(--yellow); color: var(--dark); border-color: var(--yellow); }
+
+  #footer-bottom {
+    background: #222;
+    padding: 16px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #777;
+    text-align: center;
+  }
+
+  /* WhatsApp float */
+  .wa-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #25d366;
+    color: var(--white);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    z-index: 999;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+  }
+  .wa-float:hover { transform: scale(1.08); box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+
+  /* Mobile bar */
+  #mobile_bar {
+    display: none;
+    background: var(--dark);
+    padding: 10px 15px;
+  }
+  @media (max-width: 768px) {
+    #mobile_bar { display: flex; justify-content: space-between; align-items: center; }
+    #nav_bar { display: none; }
+    #header_primary .header-benefits { display: none; }
+    .logo-text { font-size: 22px; }
+  }
+  .mobile-logo { font-family: var(--font-display); font-size: 20px; color: var(--white); }
+  .mobile-logo span { color: var(--accent); }
+  .mobile-cart-icon { color: var(--white); font-size: 22px; }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div id="top_bar">
+  <div class="container">
+    <div style="display:flex; gap:20px; align-items:center; font-size:12px;">
+      <span>RD $ DOP</span>
+      <a href="tel:+8099080750">☎ (809) 908-0750</a>
+    </div>
+    <div class="nav_right">
+      <a href="#">Iniciar sesión</a>
+      <a href="#">Ayuda ▾</a>
+      <a href="#" class="cart-icon-top" title="Carrito">🛒 <span>0</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- MOBILE BAR -->
+<div id="mobile_bar">
+  <span>☰</span>
+  <div class="mobile-logo">AUTO<span>FASHION</span></div>
+  <span class="mobile-cart-icon">🛒</span>
+</div>
+
+<!-- HEADER PRIMARY -->
+<div id="header_primary">
+  <div class="container">
+    <div class="logo-text">AUTO<span>FASHION</span></div>
+
+    <div class="header-benefits">
+      <div class="benefit-item">
+        <span class="icon">🚚</span>
+        <div><strong>Envíos gratis</strong> a partir de RD$3.000</div>
+      </div>
+      <div class="benefit-item">
+        <span class="icon">💬</span>
+        <div><strong>WhatsApp</strong> (809) 908-0750</div>
+      </div>
+      <div class="benefit-item">
+        <span class="icon">⭐</span>
+        <div><strong>100% Productos</strong> de alta calidad</div>
+      </div>
+      <div class="benefit-item">
+        <span class="icon">⏱</span>
+        <div><strong>Entrega</strong> en menos de 72 horas</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<div id="nav_bar">
+  <div class="container">
+    <ul class="mega-menu">
+      <li class="cat-btn"><a href="#">☰ CATEGORIAS</a></li>
+      <li><a href="#">¿Cómo comprar?</a></li>
+      <li><a href="#">Nosotros</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+    <div class="search-form-nav">
+      <input type="text" placeholder="Busca por Marca, accesorio, referencia...">
+      <button>🔍</button>
+    </div>
+  </div>
+</div>
+
+<!-- BREADCRUMB -->
+<div id="breadcrumb">
+  <div class="container">
+    <a href="#">Inicio</a><span class="sep">›</span>
+    <a href="#">Accesorios para Vehiculos</a><span class="sep">›</span>
+    <span>Aros</span>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div id="wrapper">
+  <div class="container">
+    <h1 class="page-heading">Aros</h1>
+
+    <!-- Toolbar -->
+    <div class="products-selection">
+      <div class="sort-select">
+        <select>
+          <option>Ventas en orden decreciente</option>
+          <option>Relevancia</option>
+          <option>Nombre, A a Z</option>
+          <option>Nombre, Z a A</option>
+          <option>Precio: de más bajo a más alto</option>
+          <option>Precio, de más alto a más bajo</option>
+        </select>
+      </div>
+      <div class="grid-list-switch">
+        <button class="active" title="Vista en cuadrícula">⊞</button>
+        <button title="Vista de lista">☰</button>
+      </div>
+      <div class="pagination-top">
+        <span>1/2</span>
+        <a href="#">›</a>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/15253-home_default/juego-tuercas-seguridad-12mm-1-50-honda-toyota-hyundai-open-end.jpg" alt="Juego de Tuercas de Seguridad 12mm x 1.50" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/inicio/843-juego-tuercas-seguridad-12mm-1-50-honda-toyota-hyundai-open-end.html">Juego de Tuercas de Seguridad 12mm x 1.50 (Extremo Abierto) | Toyota, Honda, Hyundai, Kia</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $1.646,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Proteja sus aros contra robos. Set de tuercas de seguridad universales con diseño de extremo abierto. Medida de Rosca: 12mm x 1.50 RH.</div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/3135-home_default/jeep-grand-cherokee-tuercas-de-seguridad-para-aros-tipo-original.jpg" alt="Jeep Grand Cherokee Tuercas de seguridad" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/730-jeep-grand-cherokee-tuercas-de-seguridad-para-aros-tipo-original.html">Jeep Grand Cherokee Tuercas de seguridad para aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $7.664,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Set de 4 tuercas de seguridad mas la llave para las mismas. Se sustituye una tuerca de cada aro del vehiculo por una de seguridad.</div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/3134-home_default/toyota-land-cruiser-tuercas-de-seguridad-para-aros-tipo-original.jpg" alt="Toyota Land Cruiser Tuercas de seguridad" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/325-toyota-land-cruiser-tuercas-de-seguridad-para-aros-tipo-original.html">Toyota Land Cruiser Tuercas de seguridad para aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $7.664,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Set de 4 tuercas de seguridad mas la llave para las mismas. Se sustituye una tuerca de cada aro del vehiculo por una de seguridad.</div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/3136-home_default/chevrolet-tahoe-tuercas-de-seguridad-para-aros-tipo-original.jpg" alt="Chevrolet Tahoe Tuercas de seguridad" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/731-chevrolet-tahoe-tuercas-de-seguridad-para-aros-tipo-original.html">Chevrolet Tahoe Tuercas de seguridad para aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $7.664,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Set de 4 tuercas de seguridad mas la llave para las mismas. Se sustituye una tuerca de cada aro del vehiculo por una de seguridad.</div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/3143-home_default/toyota-prado-tuercas-de-seguridad-para-aros-tipo-original.jpg" alt="Toyota Prado Tuercas de seguridad" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/734-toyota-prado-tuercas-de-seguridad-para-aros-tipo-original.html">Toyota Prado Tuercas de seguridad para aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $5.776,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Set de 4 tuercas de seguridad mas la llave para las mismas. Se sustituye una tuerca de cada aro del vehiculo por una de seguridad.</div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/3138-home_default/toyota-4runner-tuercas-de-seguridad-para-aros-tipo-original.jpg" alt="Toyota 4Runner Tuercas de seguridad" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/732-toyota-4runner-tuercas-de-seguridad-para-aros-tipo-original.html">Toyota 4Runner Tuercas de seguridad para aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $5.776,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Set de 4 tuercas de seguridad mas la llave para las mismas. Se sustituye una tuerca de cada aro del vehiculo por una de seguridad.</div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/3147-home_default/toyota-hilux-tuercas-de-seguridad-para-aros-tipo-original.jpg" alt="Toyota Hilux Tuercas de seguridad" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/735-toyota-hilux-tuercas-de-seguridad-para-aros-tipo-original.html">Toyota Hilux Tuercas de seguridad para aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $5.776,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Set de 4 tuercas de seguridad mas la llave para las mismas. Se sustituye una tuerca de cada aro del vehiculo por una de seguridad.</div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/3151-home_default/toyota-tacoma-tuercas-de-seguridad-para-aros-tipo-original.jpg" alt="Toyota Tacoma Tuercas de seguridad" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/736-toyota-tacoma-tuercas-de-seguridad-para-aros-tipo-original.html">Toyota Tacoma Tuercas de seguridad para aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $5.776,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Set de 4 tuercas de seguridad mas la llave para las mismas. Se sustituye una tuerca de cada aro del vehiculo por una de seguridad.</div>
+        </div>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/4031-home_default/tuercas-racing-de-color-arcoiris-set-de-20pcs-m12x15-aluminio.jpg" alt="Tuercas Racing Arcoiris" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/889-12694-tuercas-racing-de-color-arcoiris-set-de-20pcs-m12x15-aluminio.html">Tuercas Racing de color arcoiris set de 20pcs M12X1.5 Aluminio</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $4.282,22 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Envíos gratis para toda la República Dominicana. Disponible para envío a todo el Continente Americano.</div>
+        </div>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/4007-home_default/tuercas-racing-de-color-rojo-set-de-20pcs-m12x15-aluminio.jpg" alt="Tuercas Racing Rojo" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/888-12690-tuercas-racing-de-color-rojo-set-de-20pcs-m12x15-aluminio.html">Tuercas Racing de color rojo set de 20pcs M12X1.5 Aluminio</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $3.990,76 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Envíos gratis para toda la República Dominicana. Disponible para envío a todo el Continente Americano.</div>
+        </div>
+      </div>
+
+      <!-- Product 11 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/12237-home_default/tuercas-candado-toyota-4runner.webp" alt="Tuercas candado Toyota 4Runner" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/3229-tuercas-candado-toyota-4runner.html">Tuercas candado Toyota 4Runner</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $7.664,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Tuercas De Seguridad Toyota Genuina Para 4Runner-Hilux. Contiene 4 tuercas y un cubo llave. Envío gratis a toda la República Dominicana.</div>
+        </div>
+      </div>
+
+      <!-- Product 12 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/11423-home_default/aros-kia-sportage-18-pulgadas.jpg" alt="Aros Kia Sportage 18 Pulgadas" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/4249-aros-kia-sportage-18-pulgadas.html">Aros Kia Sportage 18 Pulgadas</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $46.905,00 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Aros 18 Kia Sportage | Juego de 4 Unidades. Envío gratis a toda la República Dominicana. KIA SPORTAGE 2018 | 18X7.5 45 5 114,3.</div>
+        </div>
+      </div>
+
+      <!-- Product 13 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/11491-home_default/aros-18-nissan-pathfinder.jpg" alt="Aros 18 Nissan Pathfinder" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/4287-aros-18-nissan-pathfinder.html">Aros 18 Nissan Pathfinder</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $46.716,20 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Aros Nissan 18 Pulgadas. Set de 4 unidades. Aplica para Pathfinder 2013+, Navara 2015+, Frontier 2015+. Envío a toda la República Dominicana.</div>
+        </div>
+      </div>
+
+      <!-- Product 14 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/13370-home_default/chevrolet-tahoe-2016-aros-de-magnesio-en-22-pulgadas-replica-tipo-original.webp" alt="Chevrolet Tahoe 2016 Aros 22 pulgadas" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/aros-para-vehiculos/1064-chevrolet-tahoe-2016-aros-de-magnesio-en-22-pulgadas-replica-tipo-original.html">Chevrolet Tahoe 2016 Aros de magnesio en 22 pulgadas / Replica tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $78.700,10 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Aros 22 Pulgadas | Chevrolet Tahoe 2016 - 2024. Set de 4 piezas. 22x9.0" OS 24, 6 hoyos, PCD 139.7.</div>
+        </div>
+      </div>
+
+      <!-- Product 15 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/12244-home_default/grand-cherokee-aros-20-de-magnesio-aros-tipo-original.webp" alt="Grand Cherokee Aros 20 magnesio" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/aros-para-vehiculos/649-grand-cherokee-aros-20-de-magnesio-aros-tipo-original.html">Grand Cherokee Aros 20 de magnesio / Aros tipo original</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $64.664,00 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Juego de aros | Jeep Grand Cherokee 2011-2013. Entrega en menos de 48 horas laborables. Réplicas del original, piezas de reemplazo OEM.</div>
+        </div>
+      </div>
+
+      <!-- Product 16 -->
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://autofashion.com.do/12046-home_default/aros-honda-accord-2018.webp" alt="Aros Honda Accord 2018" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name"><a href="https://autofashion.com.do/aros-para-vehiculos/2688-23093-aros-honda-accord-2018.html">Aros Honda Accord 2018</a></div>
+          <div class="stars"><span>★★★★★</span><span class="count">(0)</span></div>
+          <div class="product-price">RD $46.905,00 <span class="tax-label">(impuestos inc.)</span></div>
+          <div class="product-desc">Aros Replica Para Honda Accord - 18 y 19 Pulgadas. Envío Gratis a Toda La República Dominicana. Precio por juego de 4 unidades.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom pagination -->
+    <div class="pagination-bottom">
+      <div class="product-count">Mostrando 1-16 de 24 artículo(s)</div>
+      <ul class="pagination-list">
+        <li><span class="active">1</span></li>
+        <li><a href="#">2</a></li>
+        <li><a href="#">›</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div id="footer-tertiary">
+    <div class="container">
+      <div class="footer-section">
+        <div class="title">Categorias</div>
+        <ul>
+          <li><a href="#">Repuestos</a></li>
+          <li><a href="#">Audio para Vehículos</a></li>
+          <li><a href="#">Accesorios de Vehículos</a></li>
+          <li><a href="#">Accesorios 4X4</a></li>
+          <li><a href="#">GPS para Vehículos</a></li>
+          <li><a href="#">Deporte</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <div class="title">Información</div>
+        <ul>
+          <li><a href="#">Nuestras Tiendas</a></li>
+          <li><a href="#">Contáctenos</a></li>
+          <li><a href="#">Envíos y Devoluciones</a></li>
+          <li><a href="#">Términos y Condiciones</a></li>
+          <li><a href="#">Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <div class="title">Mi Cuenta</div>
+        <ul>
+          <li><a href="#">Ingresar a Mi Cuenta</a></li>
+          <li><a href="#">Mis Pedidos</a></li>
+          <li><a href="#">Mi Información Personal</a></li>
+          <li><a href="#">Mis Vales Descuento</a></li>
+          <li><a href="#">Mis Direcciones</a></li>
+        </ul>
+      </div>
+      <div class="footer-section footer-contact">
+        <div class="title">Contáctanos</div>
+        <p><span class="icon">📞</span>(809) 908-0750 / (809) 908-0739</p>
+        <p><span class="icon">✉</span>info@autofashion.com.do</p>
+        <div style="margin-top:12px; font-size:12px; color:#aaa; text-transform:uppercase; font-family:var(--font-display); letter-spacing:1px;">Síguenos</div>
+        <div class="footer-social">
+          <a href="https://twitter.com/autofashiondr" target="_blank" rel="nofollow" title="Twitter">𝕏</a>
+          <a href="https://www.facebook.com/autofashiondr/" target="_blank" rel="nofollow" title="Facebook">f</a>
+          <a href="https://www.youtube.com/@autofashiondr" target="_blank" rel="nofollow" title="YouTube">▶</a>
+          <a href="https://www.instagram.com/autofashiondr/" target="_blank" rel="nofollow" title="Instagram">◎</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <div class="title">Dirección</div>
+        <p style="font-size:12px; color:#aaa; line-height:1.6;">📍 Auto Fashion, Calle Luis F. Thomen No. 413. Ensanche Quisqueya. Santo Domingo, República Dominicana.</p>
+      </div>
+    </div>
+  </div>
+  <div id="footer-bottom">
+    © 2023 Powered by Autofashion™. All Rights Reserved
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a class="wa-float" href="https://web.whatsapp.com/send?l=es&phone=18099080750&text=Hola%20necesito%20asistencia!" target="_blank" rel="noopener noreferrer" title="Chatea con nosotros">
+  💬
+</a>
+
+</body>
+</html>
